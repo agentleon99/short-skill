@@ -2,7 +2,7 @@
 
 A Claude skill for writing timed 15–60s vertical video scripts (TikTok, Reels, Shorts), with a story mode for comedy shorts and micro dramas and an explainer mode for animated educational shorts.
 
-This repo also holds `code-video`: it builds the paste-ready production prompt for a narrated full-3D Short of a "Tam Won't Stay Gone" episode, for the Higgsfield Code Video Pipeline V2 skill.
+This repo also holds `code-video`: it turns any story or script into a paste-ready production prompt for a narrated, code-rendered Short (full 3D, 2D-in-3D or 8-bit), for the Higgsfield Code Video Pipeline V2 skill.
 
 ## Install
 
@@ -15,7 +15,7 @@ cp -r short-skill/short ~/.claude/skills/short
 cp -r short-skill/code-video ~/.claude/skills/code-video
 ```
 
-Restart Claude Code, then type `/short` followed by your idea, or `/code-video` followed by an episode number.
+Restart Claude Code, then type `/short` followed by your idea, or `/code-video` with a story or script.
 
 **Claude app:** zip the `short` folder (and the `code-video` folder, separately) and upload each under Settings → Capabilities → Skills.
 
