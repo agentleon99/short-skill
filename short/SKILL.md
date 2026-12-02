@@ -89,7 +89,7 @@ When asked for ideas, give 5, each with a one-line angle, then write the full sc
 
 ### Length
 
-Aim for about 61 seconds: roughly 150–170 spoken words. This is a starting point to test, not a law (it comes from creators observing that their 60s+ explainers outperformed their 30s ones). Still no padding: if the story runs out at 45 seconds, pick a richer story instead of stretching it.
+Write to the length the user asks for. With no length given, default to about 61 seconds (roughly 150–170 spoken words). That default is worth testing, but it is not a platform rule. The word count is only an estimate: the real length is whatever the recorded voice measures. If the take runs long, cut words instead of speeding up the voice, and keep the pauses that let a point land. Still no padding: if the story runs out at 45 seconds, pick a richer story instead of stretching it.
 
 ### Script shape
 
@@ -101,6 +101,8 @@ Aim for about 61 seconds: roughly 150–170 spoken words. This is a starting poi
 | 20–50s | **Explanation** in 3–4 steps, each one cause → effect, with a rehook about every 10 seconds. |
 | 50–61s | **Reveal** that answers the opening question, then one last line that lands (irony, what it changed today, or a loop back to the first line). |
 
+Treat this as a shape, not a formula. Don't force a stock phrase, invent a twist the facts don't support, or build suspense the ending never pays off. When the opening fact is a real tragedy, state it plainly and never play it as a joke or a spectacle.
+
 ### Writing rules
 
 1. **Rehook about every 10 seconds.** A short line that opens a new question just as the last one closes ("But that wasn't the real problem.").
@@ -109,8 +111,10 @@ Aim for about 61 seconds: roughly 150–170 spoken words. This is a starting poi
 4. **One everyday comparison** to explain the mechanism (something the viewer has held or seen).
 5. **"What if" stories:** second person, present tense, on a timeline (day 1, day 3, week 2). Promise an unexpected danger early and pay it off last.
 6. **A dry aside every 15–20 seconds** keeps the narration human.
-7. **Facts must be true and checkable.** Verify names, dates and numbers before writing. Never invent detail for drama.
-8. **Original stories only.** Never rewrite someone else's video.
+7. **Facts must be true and checkable.** Check names, dates, numbers and cause-and-effect claims against credible sources, primary or institutional where possible, and keep a short source list with the script. Never invent numbers, quotations, study results or detail for drama.
+8. **Say what kind of claim it is.** In history, separate what is documented from what is disputed. In science, separate a real experiment from a thought experiment, and label a "what if" as hypothetical in the narration or on screen.
+9. **Original stories only.** Never rewrite someone else's video, borrow another channel's characters or its narrator's cadence, or put invented words in a real person's mouth.
+10. **Show the mechanism.** Every beat needs a visual that makes the cause and effect visible. A good-looking scene that explains nothing gets cut.
 
 ### Extra output for explainer mode
 
@@ -118,21 +122,24 @@ Add these after the timed script:
 
 - **Voiceover direction:** the emotion for each beat and where delivery changes (pace, pause, emphasis), ready for a voice model.
 - **Visual style:** one of the three below, with its rules written out as rules so the generator holds the look. A bare style name gives poor results.
-  - *2D characters in a 3D world* (suits history): characters are flat and always face the camera; everything else is true 3D; light, shadow and depth blur fall on the characters too; the camera never stops moving.
-  - *8-bit pixel animation* (suits how-things-work): can be built entirely in code, with no image generation.
-  - *Full 3D* (suits science and "what if").
-- **Scene list:** one scene per beat, with camera move, character expression and props.
-- **Captions:** word-synced captions plus the overlays for key numbers and names.
-- **Sound:** music mood and 3–5 sound-effect cues.
-- **Reuse note:** the same script and voiceover can be re-rendered in a second style to test which look performs, and a related long-form video on the same topic to link from the Short. Put the CTA in the caption or the related-video link, not in the narration.
+  - *2D characters in a 3D world* (suits history): characters are flat and always face the camera; everything else is true 3D; light, shadow and depth blur fall on the characters too; the camera never stops moving. Faces stay readable on a phone, feet stay on the ground, and held props line up with the hands.
+  - *8-bit pixel animation* (suits how-things-work): built entirely in code, with no image generation. Original shapes and a small fixed palette, never recognizable game characters or sprites. Show the mechanism through movement, colour or a cutaway, with labels short enough to read at pixel size.
+  - *Full 3D* (suits science and "what if"): a clear demonstration beats decorative detail. A simplified cutaway is fine if it doesn't change the claim. Mark an illustrative stress or pressure animation as illustrative, not measured data. Use generic, unbranded objects.
+- **Scene list:** one row per beat with start and end time, narration line, visual subject, action, camera move, transition and sound event. This one timeline drives the animation, captions and sound, so the times stay provisional until the voice is recorded.
+- **Captions:** short chunks synced to the spoken words, kept clear of faces, diagrams and the platform's buttons, plus overlays for key numbers and names.
+- **Sound:** music mood and 3–5 sound-effect cues, each tied to something visible on screen. Mark the pauses too; not every move needs a whoosh.
+- **Production brief:** a short block to paste into a video pipeline (for example Higgsfield's Code Video Pipeline skill): the approved script with its wording locked, the style, target length, voice, output format (default vertical 1080 × 1920 at 30 fps), the sources to check against, and anything that must not change.
+- **Reuse note:** the same script can be re-rendered in a second style to test which look performs; say whether that version keeps the original narration and timing or gets its own. Also name a related long-form video on the same topic to link from the Short. Put the CTA in the caption or the related-video link, not in the narration.
 
 ### Explainer-mode checks
 
 - [ ] The first line is a concrete, extreme fact, with no intro
 - [ ] A new question or turn lands about every 10 seconds
-- [ ] Every name, date and number has been checked
+- [ ] Every name, date and number has been checked against a listed source
+- [ ] Hypothetical and disputed parts are labeled as such
+- [ ] Every beat has a visual that shows the cause and effect
 - [ ] The ending answers the opening question
-- [ ] About 150–170 words, none of them filler
+- [ ] Fits the requested length (default about 150–170 words), none of it filler
 - [ ] The topic is evergreen
 
 ## Quality Checks
@@ -161,4 +168,4 @@ Add these after the timed script:
 
 ---
 Adapted from short-form-script in mohitagw15856/pm-claude-skills (MIT License, Copyright (c) 2026 Mohit Aggarwal).
-Explainer mode draws on lessons from Higgsfield AI's video "How To Make VIRAL Animated Shorts Using Claude Code" (Nov 2026).
+Explainer mode draws on lessons from Higgsfield AI's video "How To Make VIRAL Animated Shorts Using Claude Code" (Nov 2026) and its Code Video Pipeline V2 skill.
