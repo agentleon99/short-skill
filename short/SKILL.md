@@ -1,6 +1,6 @@
 ---
 name: "short"
-description: "Write a timed 15–60s vertical video script (TikTok, Reels, Shorts): hook, beats, on-screen text, visuals, payoff, caption. Includes a story mode for comedy shorts and micro dramas."
+description: "Write a timed 15–60s vertical video script (TikTok, Reels, Shorts): hook, beats, on-screen text, visuals, payoff, caption. Includes story mode and an animated explainer mode."
 ---
 
 # Short-Form Script Skill
@@ -9,7 +9,7 @@ Short-form lives and dies in the first 3 seconds, then by whether each beat earn
 
 ## Working from a brief
 
-Given a topic or a long-form source, **write the full script anyway**, inferring the angle and the single takeaway. Keep total spoken copy to ~30–45s (≈80–120 words). Never pad to fill time — short and re-watchable beats long.
+Given a topic or a long-form source, **write the full script anyway**, inferring the angle and the single takeaway. Keep total spoken copy to ~30–45s (≈80–120 words), except in explainer mode, which runs about a minute (see below). Never pad to fill time — outside explainer mode, short and re-watchable beats long.
 
 ## Required Inputs
 
@@ -73,6 +73,68 @@ Add these after the timed script:
 - [ ] The last shot is a punchline, reversal or cliffhanger
 - [ ] Every line of dialogue is short and uses plain words
 
+## Explainer mode (animated educational shorts)
+
+Use this mode when the brief is a narrated animated explainer: a voiceover over animation. It tells one true story (or one "what if") that teaches one thing.
+
+### Pick the topic
+
+Evergreen only. Nothing that depends on the news or a trend, so the video can keep collecting views for years. Three lanes:
+
+- **Science (biology, psychology):** a real case or experiment the viewer can follow, or a "what if" that drops the viewer into a specific situation.
+- **How things work:** an everyday object and the reason it is built or shaped the way it is.
+- **History:** one event with a clear problem, an unlikely person and a surprising fix.
+
+When asked for ideas, give 5, each with a one-line angle, then write the full script for the one chosen (or for all 5 if asked). If a vidIQ connector is available, check the topic there before committing and take the stronger angle if it suggests one.
+
+### Length
+
+Aim for about 61 seconds: roughly 150–170 spoken words. This is a starting point to test, not a law (it comes from creators observing that their 60s+ explainers outperformed their 30s ones). Still no padding: if the story runs out at 45 seconds, pick a richer story instead of stretching it.
+
+### Script shape
+
+| Time | Beat |
+|---|---|
+| 0–5s | **Cold open** on the most extreme concrete fact: a number, a loss, an impossible situation. No greeting, no "did you know". |
+| 5–10s | **Twist or mystery:** rule out the cause the viewer expects, or state the thing nobody could explain. |
+| 10–20s | **Stake or unlikely hero:** what was on the line, or who took it on. |
+| 20–50s | **Explanation** in 3–4 steps, each one cause → effect, with a rehook about every 10 seconds. |
+| 50–61s | **Reveal** that answers the opening question, then one last line that lands (irony, what it changed today, or a loop back to the first line). |
+
+### Writing rules
+
+1. **Rehook about every 10 seconds.** A short line that opens a new question just as the last one closes ("But that wasn't the real problem.").
+2. **Specifics over adjectives.** Real names, years, counts, measurements. At most one number per sentence.
+3. **Write for the ear.** One idea per sentence, mostly under 12 words. Fragments are fine.
+4. **One everyday comparison** to explain the mechanism (something the viewer has held or seen).
+5. **"What if" stories:** second person, present tense, on a timeline (day 1, day 3, week 2). Promise an unexpected danger early and pay it off last.
+6. **A dry aside every 15–20 seconds** keeps the narration human.
+7. **Facts must be true and checkable.** Verify names, dates and numbers before writing. Never invent detail for drama.
+8. **Original stories only.** Never rewrite someone else's video.
+
+### Extra output for explainer mode
+
+Add these after the timed script:
+
+- **Voiceover direction:** the emotion for each beat and where delivery changes (pace, pause, emphasis), ready for a voice model.
+- **Visual style:** one of the three below, with its rules written out as rules so the generator holds the look. A bare style name gives poor results.
+  - *2D characters in a 3D world* (suits history): characters are flat and always face the camera; everything else is true 3D; light, shadow and depth blur fall on the characters too; the camera never stops moving.
+  - *8-bit pixel animation* (suits how-things-work): can be built entirely in code, with no image generation.
+  - *Full 3D* (suits science and "what if").
+- **Scene list:** one scene per beat, with camera move, character expression and props.
+- **Captions:** word-synced captions plus the overlays for key numbers and names.
+- **Sound:** music mood and 3–5 sound-effect cues.
+- **Reuse note:** the same script and voiceover can be re-rendered in a second style to test which look performs, and a related long-form video on the same topic to link from the Short. Put the CTA in the caption or the related-video link, not in the narration.
+
+### Explainer-mode checks
+
+- [ ] The first line is a concrete, extreme fact, with no intro
+- [ ] A new question or turn lands about every 10 seconds
+- [ ] Every name, date and number has been checked
+- [ ] The ending answers the opening question
+- [ ] About 150–170 words, none of them filler
+- [ ] The topic is evergreen
+
 ## Quality Checks
 
 - [ ] The 0–3s hook is specific and pattern-breaking; it can be said in ~2–3s
@@ -94,6 +156,9 @@ Add these after the timed script:
 - "Write a TikTok script."
 - "Write a YouTube Short about this."
 - "Write a 30-second vertical video script."
+- "Write an animated explainer Short about why X."
+- "Give me 5 history Short ideas with scripts."
 
 ---
 Adapted from short-form-script in mohitagw15856/pm-claude-skills (MIT License, Copyright (c) 2026 Mohit Aggarwal).
+Explainer mode draws on lessons from Higgsfield AI's video "How To Make VIRAL Animated Shorts Using Claude Code" (Nov 2026).

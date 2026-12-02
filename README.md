@@ -1,6 +1,6 @@
 # short-skill
 
-A Claude skill for writing timed 15–60s vertical video scripts (TikTok, Reels, Shorts), with a story mode for comedy shorts and micro dramas.
+A Claude skill for writing timed 15–60s vertical video scripts (TikTok, Reels, Shorts), with a story mode for comedy shorts and micro dramas and an explainer mode for animated educational shorts.
 
 ## Install
 
